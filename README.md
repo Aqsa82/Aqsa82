@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋, I’m Aqsa
 
-<!--
-**Aqsa82/Aqsa82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I’m a Computer Science student passionate about **.NET Development** and **Web Technologies**.  
+💻 Currently learning **ASP.NET MVC, C#, and SQL**.  
+🌱 Exploring **Frontend Development (HTML, CSS, Bootstrap, JavaScript)**.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- C#, ASP.NET MVC, SQL  
+- HTML, CSS, Bootstrap  
+- Git & GitHub  
+
+---
+
+## 📌 Projects
+- [Pet Care Dashboard](https://github.com/Aqsa82/pet-care-dashboard) – Manage pet appointments, health records, and tasks.  
+- [Student Management CRUD](#) – Simple CRUD app in ASP.NET MVC.  
+- [Football Website](#) – Static website with HTML, CSS, JS.(**In Progress**)  
+
+---
+
+## 🌐 Connect with Me
+- 💼 https://www.linkedin.com/
+- 📧 Email: your-aftabaqsa82@gmail.com  
+- 🌍 Portfolio: coming soon!  
+
+---
+
+⭐️ From [Aqsa82](https://github.com/Aqsa82)
